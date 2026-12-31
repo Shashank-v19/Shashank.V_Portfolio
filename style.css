@@ -21,8 +21,8 @@
    - Border:         #1E293B (Subtle Slate Border)
    -------------------------------------------------------------------------- */
 :root {
-  /*--bg-color: #0B1120; */
-  --bg-color: #E39632;
+  --bg-color: #0B1120; 
+  /*--bg-color: #E39632;*/
   --card-bg: #111827;
   --primary-blue: #3B82F6;
   --bright-blue: #60A5FA;
